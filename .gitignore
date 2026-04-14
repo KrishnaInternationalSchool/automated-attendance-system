@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+email_config.py
+
+trainer/
+unknown_faces/
+
+# Generated during runtime
+attendance.csv
+
+# Optional local artifacts
+.DS_Store
+Thumbs.db
